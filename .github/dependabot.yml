@@ -1,0 +1,14 @@
+# Set update schedule for GitHub Actions
+
+version: 2
+updates:
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      commit-message:
+        prefix: "[#1515] "
+      pull-request-branch-name:
+        prefix: "iox2-1515"
+        separator: "-"
