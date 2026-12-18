@@ -12,3 +12,40 @@ updates:
     pull-request-branch-name:
         prefix: "iox2-1515"
         separator: "-"
+
+  - package-ecosystem: "cargo"
+    directories:
+      - "/"
+      - "/integrations/zenoh"
+      - "/integrations/ros2"
+      - "/integrations/ros2-protocol"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 0   # security updates only
+    commit-message:
+        prefix: "[#1515] "
+    pull-request-branch-name:
+        prefix: "iox2-1515"
+        separator: "-"
+
+  - package-ecosystem: "pip"
+    directory: "/iceoryx2-ffi/python"            # folder containing requirements.txt, pyproject.toml, etc.
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 0
+    commit-message:
+        prefix: "[#1515] "
+    pull-request-branch-name:
+        prefix: "iox2-1515"
+        separator: "-"
+
+  - package-ecosystem: "bazel"
+    directory: "/"           # folder containing MODULE.bazel or WORKSPACE
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 0
+    commit-message:
+        prefix: "[#1515] "
+    pull-request-branch-name:
+        prefix: "iox2-1515"
+        separator: "-"
