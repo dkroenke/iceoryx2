@@ -21,7 +21,7 @@ updates:
       - "/integrations/ros2-protocol"
     schedule:
       interval: "weekly"
-    open-pull-requests-limit: 0   # security updates only
+    open-pull-requests-limit: 0
     commit-message:
         prefix: "[#1515] "
     pull-request-branch-name:
@@ -29,7 +29,9 @@ updates:
         separator: "-"
 
   - package-ecosystem: "pip"
-    directory: "/iceoryx2-ffi/python"            # folder containing requirements.txt, pyproject.toml, etc.
+    directories:
+      - "/iceoryx2-ffi/python"
+      - "/doc/api/python"  
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 0
